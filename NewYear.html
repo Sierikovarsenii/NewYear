@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewYear</title>
+</head>
+<style>
+/* .container { display: flex; justify-content: center; padding: 0% auto; } */
+@keyframes fall { 0% { transform: translateX(-30px); opacity: 1; } 100% { transform: translateY(calc(100vh + 10px)); opacity: 0; } }
+@keyframes fall2 { 0% { opacity: 0; } 50% { transform: translateX(30px); opacity: 1; } 100% { transform: translateY(calc(100vh - 10px)); opacity: 0; } }
+@keyframes colorChange { 0% { background-color: red; } 50% { background-color: lime; } 100% { background-color: red; } }
+.snow1 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 7.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow2 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 17.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow3 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 27.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow4 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 37.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow5 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 47.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow6 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 57.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow7 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 67.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow8 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 77.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow9 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 87.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow10 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 97.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow11 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 2.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow12 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 12.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow13 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 22.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow14 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 32.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow15 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 42.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow16 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 52.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow17 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 62.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow18 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 72.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow19 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 82.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow20 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 92.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+
+table {
+    width: 100%;
+    height: 80vh;
+    border-collapse: collapse;
+  }
+  /* td {
+    border: 1px solid black;
+  } */
+  .darkblue {
+    background-color: darkblue;
+  }
+  .darkred {
+    background-color: darkred;
+  }
+  .brown {
+    background-color: brown;
+  }
+  .green {
+    background-color: green;
+  }
+  
+  .yellow {
+    background-color: yellow;
+  }
+  .doorhandle {
+    display: flex; width: 25%; height: 25%;
+    background-color: yellow; border-radius: 50%;
+}
+.windowwidth {
+  display: flex; width: 100%; height: 20%;
+    background-color: black;
+    align-items: center; margin-bottom: -15%;
+}
+.windowheight {
+  display: flex; width: 20%; height: 100%;
+    background-color: black;
+    align-items: center; margin-bottom: -85%; margin-left: 38%;
+}
+.ball {
+  border-radius: 50%; width: 50%; height: 50%; animation-name: colorChange; animation-duration: 1s; animation-iteration-count: infinite; margin-left: 25%;
+}
+.timer {
+  display: flex; margin: 0% auto; justify-content: space-around; flex-direction: row; width: 80vh; height: 17vh; background-color: blue; color: purple; text-align: center; text-wrap: wrap;
+}
+.days {
+  display: flex;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+.hours {
+  display: flex;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+.minutes {
+  display: flex;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+.seconds {
+  display: flex;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+
+.timer {
+  width: 80vh;
+}
+.timer {
+  width: 90vw;
+  max-width: 600px;
+  min-width: 280px;
+  box-sizing: border-box;
+}
+.days, .hours, .minutes, .seconds {
+  align-items: center;
+  flex-direction: column;
+}
+.timer p {
+  white-space: normal;
+}
+button {
+  width: auto; height: auto;
+  justify-content: center;
+  color: yellowgreen;
+  background-color: navy;
+  cursor: pointer;
+}
+.start {
+  display: flex;
+  margin-top: 0vh;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+img {
+  width: 100%; height: 100%;
+  cursor: pointer;
+}
+@media (max-width: 480px) {
+  .timer p {
+    font-size: clamp(9px, 3vw, 14px);
+  }
+}
+.timer {
+    height: auto;
+  }
+
+  .time-text {
+    font-size: 11px;
+  }
+
+  .num {
+    font-size: 22px;
+  }
+</style>
+<body>
+    <div class="snow1"></div>
+    <div class="snow2"></div>
+    <div class="snow3"></div>
+    <div class="snow4"></div>
+    <div class="snow5"></div>
+    <div class="snow6"></div>
+    <div class="snow7"></div>
+    <div class="snow8"></div>
+    <div class="snow9"></div>
+    <div class="snow10"></div>
+    <div class="snow11"></div>
+    <div class="snow12"></div>
+    <div class="snow13"></div>
+    <div class="snow14"></div>
+    <div class="snow15"></div>
+    <div class="snow16"></div>
+    <div class="snow17"></div>
+    <div class="snow18"></div>
+    <div class="snow19"></div>
+    <div class="snow20"></div>
+
+    <table>
+
+        <tr>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+        </tr>
+        <tr>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+        </tr>
+        <tr>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+        </tr>
+        <tr>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="darkblue"></td>
+        </tr>
+        <tr>
+            <td class="darkblue"></td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="darkblue"></td>
+        </tr>
+        <tr>
+            <td class="darkblue"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="green">
+              <div class="ball"></div>
+            </td>
+            <td class="green"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="brown"></td>
+            <td class="yellow">
+              
+            </td>
+            <td class="brown"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="brown"></td>
+            <td class="yellow">
+              
+            </td>
+            <td class="brown"></td>
+            <td class="darkblue"></td>
+        </tr>
+        <tr>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="brown"></td>
+            <td class="yellow">
+              
+            </td>
+            <td class="brown"></td>
+            <td class="darkred">
+                <div class="doorhandle"></div>
+            </td>
+            <td class="darkred"></td>
+            <td class="brown"></td>
+            <td class="yellow">
+              
+            </td>
+            <td class="brown"></td>
+            <td class="darkblue"></td>
+        </tr>
+        <tr>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="darkblue"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="darkred"></td>
+            <td class="darkred"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="brown"></td>
+            <td class="darkblue"></td>
+        </tr>
+
+    </table>
+
+    <div class="timer" id="timer">
+
+      <div class="days" id="days">
+        <span class="num">00</span>
+  <span class="time-text">Днів</span>
+      </div>
+      <div class="hours" id="hours">
+        <span class="num">00</span>
+  <span class="time-text">Годин</span>
+      </div>
+      <div class="minutes" id="minutes">
+        <span class="num">00</span>
+        <span class="time-text">Хвилин</span>
+      </div>
+      <div class="seconds" id="seconds">
+        <span class="num">00</span>
+  <span class="time-text">Секунд</span>
+      </div>
+      <!-- <div class="start" id="start">
+        <img id="startBtn" src="data:image/jpeg;base64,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" alt="start">
+      </div> -->
+    </div>
+</body>
+<script>
+const newYear = new Date(new Date().getFullYear() + 1, 0, 1);
+
+const daysEl = document.querySelector('#days .num');
+const hoursEl = document.querySelector('#hours .num');
+const minutesEl = document.querySelector('#minutes .num');
+const secondsEl = document.querySelector('#seconds .num');
+
+const startBtn = document.querySelector('#start img');
+
+let interval = null;
+let started = true;
+
+function updateTimer() {
+  const now = new Date();
+  const diff = newYear - now;
+
+  if (diff <= 0) return;
+
+  const days = Math.floor(diff / 1000 / 60 / 60 / 24);
+  const hours = Math.floor(diff / 1000 / 60 / 60) % 24;
+  const minutes = Math.floor(diff / 1000 / 60) % 60;
+  const seconds = Math.floor(diff / 1000) % 60;
+
+  daysEl.textContent = days.toString().padStart(2,'0');
+  hoursEl.textContent = hours.toString().padStart(2,'0');
+  minutesEl.textContent = minutes.toString().padStart(2,'0');
+  secondsEl.textContent = seconds.toString().padStart(2,'0');
+}
+
+function startTimer() {
+  updateTimer();
+  interval = setInterval(updateTimer, 1000);
+  started = true;
+}
+
+function stopTimer() {
+  clearInterval(interval);
+  started = false;
+}
+
+startTimer();
+
+startBtn.addEventListener('click', () => {
+  if (started) stopTimer();
+  else startTimer();
+});
+
+document.getElementById('startBtn').addEventListener('click', () => {
+  if (started) {
+    clearInterval(interval);
+    started = false;
+  } else {
+    updateTimer();
+    interval = setInterval(updateTimer, 1000);
+    started = true;
+  }
+});
+</script>
+</html>
