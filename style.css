@@ -1,0 +1,416 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+/* .container { display: flex; justify-content: center; padding: 0% auto; } */
+@keyframes fall { 0% { transform: translate(0, 0); opacity: 1; } 100% { transform: translateY(calc(100vh + 10px)); opacity: 0; } }
+@keyframes fall2 { 0% { opacity: 0; } 50% { transform: translate(30px, 0vh); opacity: 1; } 100% { transform: translate(0, 75vh); opacity: 0; } }
+@keyframes colorChange { 0% { background-color: red; } 50% { background-color: lime; } 100% { background-color: red; } }
+.snow1 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 7.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow2 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 17.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow3 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 27.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow4 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 37.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow5 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 47.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow6 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 57.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow7 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 67.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow8 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 77.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow9 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 87.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow10 { width: 1%; height: 1%; background-color: whitesmoke; color: white; border-radius: 90%; position: absolute; left: 97.5%; animation-name: fall; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow11 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 2.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow12 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 12.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow13 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 22.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow14 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 32.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow15 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 42.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow16 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 52.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow17 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 62.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow18 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 72.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow19 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 82.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+.snow20 { width: 1%; height: 1%; background-color: white; color: white; border-radius: 90%; position: absolute; left: 92.5%; animation-name: fall2; animation-duration: 5s; animation-iteration-count: infinite; animation-fill-mode: forwards; }
+
+.moon {
+    position: absolute;
+    top: 6vh;
+    left: 51%;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background-color: transparent;
+    box-shadow: -15px 10px 0 0 #fff799;
+    filter: drop-shadow(0 0 15px rgba(255, 247, 153, 0.8));
+    z-index: 2;
+    pointer-events: none;
+    animation: moonFloat 4s ease-in-out infinite alternate;
+  }
+  
+  @keyframes moonFloat {
+    from {
+      transform: translateY(0) rotate(-10deg);
+    }
+    to {
+      transform: translateY(-6px) rotate(-5deg);
+    }
+  }
+
+#fireworksCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80vh;
+    pointer-events: none;
+    z-index: 10;
+  }
+  
+  .new-year-banner {
+    display: none;
+    position: fixed;
+    top: 12%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 139, 0.85);
+    color: yellow;
+    border: 4px solid yellow;
+    border-radius: 15px;
+    padding: 15px 30px;
+    font-size: clamp(22px, 4vw, 44px);
+    font-weight: bold;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 20;
+    box-shadow: 0 0 25px yellow;
+    animation: pulseBanner 1.2s infinite alternate;
+  }
+  
+  @keyframes pulseBanner {
+    from { transform: translateX(-50%) scale(1); }
+    to { transform: translateX(-50%) scale(1.07); }
+  }
+
+[class^="snow"] {
+  top: 0;
+  width: 1%;
+  height: 1%;
+  border-radius: 50%;
+  position: absolute;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+}
+
+#houseDoor {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .santa-peek {
+    position: absolute;
+    bottom: 0;
+    left: 100%;
+    transform: translateX(-50%) scale(0);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    pointer-events: none;
+    z-index: 15;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+  
+  .santa-peek.show {
+    transform: translateX(-50%) scale(1);
+  }
+  
+  .santa-face {
+    font-size: clamp(35px, 6vw, 60px);
+  line-height: 1;
+  }
+  
+  .santa-bubble {
+    background-color: white;
+  color: darkred;
+  font-weight: bold;
+  font-size: clamp(12px, 1.5vw, 18px);
+  padding: 4px 10px;
+  border-radius: 12px;
+  border: 2px solid darkred;
+  white-space: nowrap;
+  margin-bottom: 4px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  }
+
+  .door-cell {
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+  }
+  
+  .door-cell.door-open {
+    background-color: #000000 !important;
+  }
+  
+  .door-cell.door-open .doorhandle {
+    opacity: 0;
+  }
+
+  .tree-star {
+    position: absolute;
+    top: -15%;
+    left: 100%;
+    transform: translateX(-50%);
+    color: gold;
+    font-size: clamp(28px, 4.5vw, 52px);
+    line-height: 1;
+    text-shadow: 0 0 15px yellow, 0 0 25px orange;
+    z-index: 5;
+    pointer-events: none;
+    animation: starGlow 1.5s infinite alternate;
+  }
+  
+  @keyframes starGlow {
+    from {
+      transform: translateX(-50%) scale(1);
+      text-shadow: 0 0 10px yellow;
+    }
+    to {
+      transform: translateX(-50%) scale(1.15);
+      text-shadow: 0 0 25px yellow, 0 0 40px orange;
+    }
+  }
+
+table {
+    width: 100%;
+    height: 80vh;
+    border-collapse: collapse;
+  }
+  /* td {
+    border: 1px solid black;
+  } */
+  .darkblue {
+    background-color: darkblue;
+  }
+  .darkred {
+    background-color: darkred;
+  }
+  .brown {
+    background-color: brown;
+  }
+  .green {
+    background-color: green;
+  }
+  
+  .yellow {
+    background-color: yellow;
+  }
+  .doorhandle {
+    display: flex; width: 25%; height: 25%;
+    background-color: yellow; border-radius: 50%;
+}
+.windowwidth {
+  display: flex; width: 100%; height: 20%;
+    background-color: black;
+    align-items: center; margin-bottom: -15%;
+}
+.windowheight {
+  display: flex; width: 20%; height: 100%;
+    background-color: black;
+    align-items: center; margin-bottom: -85%; margin-left: 38%;
+}
+
+.win-top, .win-bottom {
+    position: relative;
+  }
+  
+  .win-top {
+    box-shadow: 
+      inset 5px 0 0 #4a1c06,
+      inset -5px 0 0 #4a1c06,
+      inset 0 5px 0 #4a1c06,
+      inset 0 -3px 0 #4a1c06,
+      inset 0 0 15px rgba(255, 165, 0, 0.7);
+  }
+  
+  .win-bottom {
+    box-shadow: 
+      inset 5px 0 0 #4a1c06,
+      inset -5px 0 0 #4a1c06,
+      inset 0 -5px 0 #4a1c06,
+      inset 0 2px 0 #4a1c06,
+      inset 0 0 15px rgba(255, 165, 0, 0.7);
+  }
+  
+  .win-top::after, .win-bottom::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 5px;
+    background-color: #4a1c06;
+    transform: translateX(-50%);
+  }
+
+.ball {
+  border-radius: 50%; width: 50%; height: 50%; animation-name: colorChange; animation-duration: 1s; animation-iteration-count: infinite; margin-left: 25%;
+}
+.timer {
+  display: flex; margin: 0% auto; justify-content: space-around; flex-direction: row; width: 80vh; height: 17vh; background-color: blue; color: purple; text-align: center; text-wrap: wrap;
+}
+.days {
+  display: flex;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+.hours {
+  display: flex;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+.minutes {
+  display: flex;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+.seconds {
+  display: flex;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+
+.timer {
+  width: 80vh;
+}
+.timer {
+  width: 90vw;
+  max-width: 600px;
+  min-width: 280px;
+  box-sizing: border-box;
+}
+.days, .hours, .minutes, .seconds {
+  align-items: center;
+  flex-direction: column;
+}
+.timer p {
+  white-space: normal;
+}
+button {
+  width: auto; height: auto;
+  justify-content: center;
+  color: yellowgreen;
+  background-color: navy;
+  cursor: pointer;
+}
+.start {
+  display: flex;
+  margin-top: 0vh;
+  width: 15%; height: 87.5%;
+  background-color: yellow;
+  justify-content: center;
+}
+img {
+  width: 100%; height: 100%;
+  cursor: pointer;
+}
+@media (max-width: 480px) {
+  .timer p {
+    font-size: clamp(9px, 3vw, 14px);
+  }
+}
+.timer {
+  margin: 0;
+  flex: 1;
+  height: 80px;
+  }
+
+  .time-text {
+    font-size: 11px;
+  }
+
+  .num {
+    font-size: 22px;
+  }
+  .bottom-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 95vw;
+  max-width: 1000px;
+  margin: 0.1vh auto 0;
+}
+.playlist {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        width: 300px;
+        height: 80px;
+        background-color: blue;
+        padding: 5px 10px;
+        box-sizing: border-box;
+}
+.track-title {
+    background-color: yellow;
+  color: purple;
+  font-size: 13px;
+  font-weight: bold;
+  width: 100%;
+  padding: 3px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  }
+
+  #trackTitle {
+    display: inline-block;
+    padding-left: 100%;
+    animation: marqueeText 10s linear infinite;
+  }
+
+  .track-title:hover #trackTitle {
+    animation-play-state: paused;
+  }
+
+  @keyframes marqueeText {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  
+  .controls {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .controls button {
+    background-color: yellow;
+    color: purple;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 3px 12px;
+    cursor: pointer;
+  }
+  
+  .controls button:hover {
+    background-color: lime;
+  }
+@media (max-width: 768px) {
+  .bottom-bar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .playlist {
+    width: 90vw;
+    max-width: 600px;
+  }
+}
